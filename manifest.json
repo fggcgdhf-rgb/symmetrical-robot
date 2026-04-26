@@ -1,0 +1,11 @@
+{
+  "display_name": "Phone & Social Extension",
+  "version": "1.0.0",
+  "author": "Custom",
+  "description": "โทรศัพท์จำลอง: Instagram, LINE, TikTok, Twitter, ตั้งค่า, บันทึก, เพลง, สภาพอากาศ, เลี้ยงสัตว์",
+  "js": "index.js",
+  "css": "style.css",
+  "homepage": "",
+  "tags": ["social", "phone", "ui"],
+  "requires": []
+}
